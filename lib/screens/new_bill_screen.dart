@@ -68,10 +68,10 @@ class _NewBillScreenState extends State<NewBillScreen> {
 
   Future<void> _save() async {
     final messenger = ScaffoldMessenger.of(context);
-    if (_concept.text.trim().isEmpty) return messenger.showSnackBar(const SnackBar(content: Text('Escribe el concepto (luz, agua, internet…)')));
-    if (_total <= 0) return messenger.showSnackBar(const SnackBar(content: Text('Ingresa un monto válido')));
+    if (_concept.text.trim().isEmpty) { messenger.showSnackBar(const SnackBar(content: Text('Escribe el concepto (luz, agua, internet…)'))); return; }
+    if (_total <= 0) { messenger.showSnackBar(const SnackBar(content: Text('Ingresa un monto válido'))); return; }
     final amounts = _amounts;
-    if (amounts == null) return messenger.showSnackBar(const SnackBar(content: Text('Los porcentajes deben sumar 100%')));
+    if (amounts == null) { messenger.showSnackBar(const SnackBar(content: Text('Los porcentajes deben sumar 100%'))); return; }
 
     setState(() => _busy = true);
     try {
