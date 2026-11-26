@@ -8,5 +8,4 @@ build/
 *.jks
 key.properties
 android/local.properties
-android/app/google-services.json
 .DS_Store

@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "273148542790",
+    "project_id": "roomiesbills",
+    "storage_bucket": "roomiesbills.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:273148542790:android:30e10f8e78e48fadb5ef47",
+        "android_client_info": {
+          "package_name": "com.roomies.roomies"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "273148542790-ekb7fc9pck73r6k7934ognthhe43m1r5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBv64a5Ue_j3BRynhiZRh8Pd10BnrJrK3Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "273148542790-ekb7fc9pck73r6k7934ognthhe43m1r5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
